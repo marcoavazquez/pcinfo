@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="js/index.js?v=2"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet"> -->
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Share+Tech&display=swap" rel="stylesheet"> -->
+  <link href="https://fonts.googleapis.com/css2?family=Cute+Font&display=swap" rel="stylesheet">
+  <title>PC Info</title>
+</head>
+<body>
+  <button id="btn-menu" class="btn-menu"></button>
+  <aside class="menu" id="menu">
+    <label>
+      Theme
+      <br />
+      <select id="theme-selector">
+        <option value="1">Default</option>
+        <option value="2">Simple</option>
+      </select>
+    </label>
+    
+    <label>
+      Refresh every
+      <span id="refresh-range-value">1</span>s
+      <br/>
+      <input type="range" id="refresh-range-input" min="1" max="10" step="1" value="1"/>
+    </label>
+  </aside>
+  <main></main>
+</body>
+</html>

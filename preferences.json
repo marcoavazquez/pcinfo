@@ -1,0 +1,43 @@
+{
+  "cpu": {
+    "name": "AMD Ryzen 7 5800X",
+    "temp": {
+      "name":"Temperatures.CCD1 (Tdie)",
+      "maxValue": 100
+    },
+    "power": {
+      "name": "Powers.Package",
+      "maxValue": 120
+    },
+    "load": {
+      "name":"Load.CPU Total",
+      "maxValue": 100
+    }
+  },
+  "ram": {
+    "name": "Total Memory",
+    "load": {
+      "name": "Load.Memory",
+      "maxValue": 100
+    }
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 2060",
+    "power": {
+      "name": "Powers.GPU Package",
+      "maxValue": 160
+    },
+    "temp": {
+      "name": "Temperatures.GPU Core",
+      "maxValue": 99
+    },
+    "load":{
+      "name": "Load.GPU Core",
+      "maxValue": 100
+    },
+    "vram": {
+      "name": "Load.GPU Memory",
+      "maxValue": 100
+    }
+  }
+}

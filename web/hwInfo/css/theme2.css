@@ -1,0 +1,49 @@
+.component {
+  text-align: center;
+  border: 1px solid #333;
+  border-radius: 0.25rem;
+  padding: 0 0.5rem 0.5rem 0.5rem;
+}
+
+.component-title {
+  padding-bottom: 0.25rem;
+}
+
+.component-sensors {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.component-sensor {
+  border-radius: 0.1rem;
+  border: 1px solid #aaa;
+  width: 8rem;
+  transition: 0.5s ease-in-out all;
+}
+
+.component-sensor-title {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.component-sensor-value {
+  font-size: 2rem;
+}
+
+.component-sensor-other {
+  display: flex;
+  font-size: 1.2rem;
+}
+
+.component-sensor-other > div {
+  flex: 1;
+  padding: 0 0.25rem;
+  opacity: 0.8;
+}
+
+.component-sensor.warning {
+  border: 1px solid #a33;
+  box-shadow: 0 0 0.25rem red;
+}
